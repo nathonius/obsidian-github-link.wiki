@@ -1,1 +1,1 @@
-Welcome to the obsidian-github-link wiki!
+Some stuff here.
