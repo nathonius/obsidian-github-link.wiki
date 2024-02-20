@@ -10,5 +10,5 @@ per_page: 5
 ```
 ````
 
-![TableExample1.png](./assets/TableExample1.png)
+![TableExample1.png](TableExample1.png)
 See [[Codeblock Reference]] for details or [[Codeblock Examples]] for more examples.
