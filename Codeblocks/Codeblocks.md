@@ -10,5 +10,14 @@ per_page: 5
 ```
 ````
 
-![TableExample1.png](TableExample1.png)
+<img width="717" alt="TableExample1" src="https://github.com/nathonius/obsidian-github-link/assets/4851889/de0bb532-e253-4e98-acc9-77bbe88126e2">
+
 See [[Codeblock Reference]] for details or [[Codeblock Examples]] for more examples.
+
+# Codeblock Reference
+
+TODO
+
+# Codeblock Examples
+
+TODO
