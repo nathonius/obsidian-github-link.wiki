@@ -36,13 +36,13 @@ For best results with the full suite of features offered by the plugin but no mo
   - Contents (read-only)
   - Issues (read-only)
   - Pull requests (read-only)
-- Account permissions
-  - Profile (read and write)
 
 ## Access token (classic)
 
 Classic access tokens are similar to fine-grained, but are less restricted. The token should be created with the `repo` scope.
 
 ## CLI access token
+
+> ⚠️ This token can do anything you can do. This plugin does not use any write APIs, but in the wrong hands the token could be destructive. Use at your own risk.
 
 If other methods of authentication fail or attempting to use the plugin with a private repository that does not allow OAuth tokens, the CLI's access token can be used. After [setting up the GitHub CLI](https://github.com/cli/cli?tab=readme-ov-file#installation) and [authenticating it](https://cli.github.com/manual/gh_auth_login), use the `gh auth token` command, described [here](https://cli.github.com/manual/gh_auth_token).
