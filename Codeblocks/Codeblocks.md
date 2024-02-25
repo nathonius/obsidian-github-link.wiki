@@ -23,7 +23,8 @@ The codeblock should use `github-query` as its language, must be a valid YAML co
 | `outputType` | `table`                           | Required. Only table is currently supported.                                        |
 | `queryType`  | `issue` or `pull-request`         | Required.                                                                           |
 | `columns`    | See Supported Columns list below. | Optional. Should be an array of values. Adding one value overrides the default set. |
-## List My Assigned Issues
+
+## List my assigned issues
 
 **Note:** this requires a valid token.
 
