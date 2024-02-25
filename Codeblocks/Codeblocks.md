@@ -16,18 +16,45 @@ See [Codeblock Reference](#codeblock-reference) for details or [Codeblock Exampl
 
 # Codeblock Reference
 
-The codeblock should use `github-query` as its language, and supports the following options regardless of query type:
+The codeblock should use `github-query` as its language, must be a valid YAML codeblock, and supports the following options regardless of query type:
 
-| Option       | Values                            | Description                                                                                                                                                                                       |
-| ------------ | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `outputType` | `table`                           | Required. Only table is currently supported.                                                                                                                                                      |
-| `queryType`  | `issue` or `pull-request`           | Required.                                                                                                                                                                                         |
-| `columns`    | See Supported Columns list below. | Optional. Should be an array of values. Adding one value overrides the default set.                                                                                                                                                           |
-| `query`      | A valid GitHub search query.      | Required for custom queries, overrides some other params. See the [GitHub docs](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests) for more information. |
-| `per_page`  | Integer.                                                         | Optional. Number of items to return per-page. Default value can be configured in plugin settings.                                                              |
-| `page`      | Integer.                                                         | Optional. Page of results to use.                                                                          |
-| `org` | Name of a user or organization. | Optional for some queries, required for others. Plugin will attempt to guess the org to use based on plugin settings, or use the default account. |
-| `repo` | Name of a repo. | Required for most queries. If listing assigned issues or pull requests, or using a custom query, can be omitted. |
-# Codeblock Examples
+| Option       | Values                            | Description                                                                         |
+| ------------ | --------------------------------- | ----------------------------------------------------------------------------------- |
+| `outputType` | `table`                           | Required. Only table is currently supported.                                        |
+| `queryType`  | `issue` or `pull-request`         | Required.                                                                           |
+| `columns`    | See Supported Columns list below. | Optional. Should be an array of values. Adding one value overrides the default set. |
+## List My Assigned Issues
 
-TODO
+**Note:** this requires a valid token.
+
+| Option      | Values                                                           | Description                                                                                                |
+| ----------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `org`       | Name of a user or organization.                                  | Optional. Will use token for default account if not given.                                                 |
+| `filter`    | `assigned`, `created`, `mentioned`, `subscribed`, `repos`, `all` | Optional. What type of issues to return. `all` and `repos` return all issues, regardless of participation. |
+| `state`     | `open`, `closed`, `all`                                          | Optional. Default is `open`.                                                                               |
+| `labels`    | Label or array of issue labels.                                  | Optional. Only matching issues will be included.                                                           |
+| `sort`      | `created`, `updated`, `comments`                                 | Optional.                                                                                                  |
+| `direction` | `desc`, `asc`                                                    | Optional.                                                                                                  |
+| `since`     | `YYYY-MM-DDTHH:MM:SSZ`                                           | Optional. Minimum update date, in full ISO format.                                                         |
+| `per_page`  | Integer.                                                         | Optional. Number of items to return per-page. Default can be configured in plugin settings.                |
+| `page`      | Integer.                                                         | Page of results to use.                                                                                    |
+
+### Examples
+#### Most recent open assigned issues
+
+````
+```github-query
+outputType: table
+queryType: issue
+```
+````
+#### Most recently closed assigned issues
+
+````
+```github-query
+outputType: table
+queryType: issue
+state: closed
+sort: updated
+```
+````
