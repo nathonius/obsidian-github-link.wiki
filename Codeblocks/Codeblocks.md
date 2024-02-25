@@ -24,6 +24,8 @@ The codeblock should use `github-query` as its language, and supports the follow
 | `queryType`  | `issue` or `pull-request`           | Required.                                                                                                                                                                                         |
 | `columns`    | See Supported Columns list below. | Optional. Should be an array of values. Adding one value overrides the default set.                                                                                                                                                           |
 | `query`      | A valid GitHub search query.      | Required for custom queries, overrides other params. See the [GitHub docs](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests) for more information. |
+| `per_page`  | Integer.                                                         | Optional. Number of items to return per-page. Default value can be configured in plugin settings.                                                              |
+| `page`      | Integer.                                                         | Optional. Page of results to use.                                                                          |
 
 # Codeblock Examples
 
