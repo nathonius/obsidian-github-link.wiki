@@ -100,3 +100,41 @@ state: all
 assignee: none
 ```
 ````
+
+#### Recently closed issues for repo with pull request included
+````
+```github-query
+outputType: table
+queryType: issue
+org: nathonius
+repo: obsidian-github-link
+state: closed
+columns: [number, title, pr]
+```
+````
+
+## List pull requests for repo
+
+| Option      | Values                                             | Description                                                                                 |
+| ----------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `org`       | Name of a user or organization.                    | Required.                                                                                   |
+| `repo`      | Repository name.                                   | Required.                                                                                   |
+| `state`     | `open`, `closed`, `all`                            | Optional.                                                                                   |
+| `head`      | `user:ref-name` or `org:ref-name`.                 | Optional. Filter to head user or org with branch name.                                      |
+| `base`      | `branch-name-base`                                 | Optional. Filter by base branch name.                                                       |
+| `sort`      | `created`, `updated`, `popularity`, `long-running` | Optional.                                                                                   |
+| `direction` | `desc`, `asc`                                      | Optional. Sets sort order.                                                                  |
+| `per_page`  | Integer.                                           | Optional. Number of items to return per-page. Default can be configured in plugin settings. |
+| `page`      | Integer.                                           | Page of results to use.                                                                     |
+### Examples
+#### Most recent pull requests for repo
+
+````
+```github-query
+outputType: table
+queryType: pull-request
+org: nathonius
+repo: obsidian-github-link
+state: all
+```
+````
