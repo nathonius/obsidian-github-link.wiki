@@ -28,6 +28,21 @@ Paste the code on GitHub and follow the prompts to authorize the plugin. The mod
 
 ## Access token (fine-grained)
 
+Fine-grained access tokens can be generated in account Settings > Developer settings > Personal access tokens > Fine-grained tokens, or at [this link](https://github.com/settings/tokens?type=beta). Though currently in beta, fine-grained tokens restrict access to ensure the token used by the plugin can only read from GitHub, not make any changes.
+
+For best results with the full suite of features offered by the plugin but no more, select "All repositories" or "Only select repositories" and grant the following permissions:
+
+- Repository permissions
+  - Contents (read-only)
+  - Issues (read-only)
+  - Pull requests (read-only)
+- Account permissions
+  - Profile (read and write)
+
 ## Access token (classic)
 
+Classic access tokens are similar to fine-grained, but are less restricted. The token should be created with the `repo` scope.
+
 ## CLI access token
+
+If other methods of authentication fail or attempting to use the plugin with a private repository that does not allow OAuth tokens, the CLI's access token can be used. After [setting up the GitHub CLI](https://github.com/cli/cli?tab=readme-ov-file#installation) and [authenticating it](https://cli.github.com/manual/gh_auth_login), use the `gh auth token` command, described [here](https://cli.github.com/manual/gh_auth_token).
