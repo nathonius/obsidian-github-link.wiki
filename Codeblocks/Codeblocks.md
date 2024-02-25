@@ -26,7 +26,8 @@ The codeblock should use `github-query` as its language, and supports the follow
 | `query`      | A valid GitHub search query.      | Required for custom queries, overrides some other params. See the [GitHub docs](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests) for more information. |
 | `per_page`  | Integer.                                                         | Optional. Number of items to return per-page. Default value can be configured in plugin settings.                                                              |
 | `page`      | Integer.                                                         | Optional. Page of results to use.                                                                          |
-
+| `org` | Name of a user or organization. | Optional for some queries, required for others. Plugin will attempt to guess the org to use based on plugin settings, or use the default account. |
+| `repo` | Name of a repo. | Required for most queries. If listing assigned issues or pull requests, or using a custom query, can be omitted. |
 # Codeblock Examples
 
 TODO
