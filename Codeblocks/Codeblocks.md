@@ -12,7 +12,7 @@ per_page: 5
 
 <img width="717" alt="TableExample1" src="https://github.com/nathonius/obsidian-github-link/assets/4851889/de0bb532-e253-4e98-acc9-77bbe88126e2">
 
-See [Codeblock Reference](#codeblock-reference) for details or [Codeblock Examples](#codeblock-examples) for more.
+See [Codeblock Reference](#codeblock-reference) for details.
 
 # Codeblock reference
 
