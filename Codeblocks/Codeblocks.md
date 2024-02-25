@@ -14,7 +14,7 @@ per_page: 5
 
 See [Codeblock Reference](#codeblock-reference) for details or [Codeblock Examples](#codeblock-examples) for more.
 
-# Codeblock Reference
+# Codeblock reference
 
 The codeblock should use `github-query` as its language, must be a valid YAML codeblock, and supports the following options regardless of query type:
 
