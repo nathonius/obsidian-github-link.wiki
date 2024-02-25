@@ -16,7 +16,7 @@ There are four different options for authentication, presented here in order of 
 
 ## Automated token generation
 
-This is the preferred method of authentication - a unique token is generated for use only by Obsidian GitHub Link, and can be revoked at any time.
+This is the preferred method of authentication - a unique token is generated for use only by Obsidian GitHub Link, and can be revoked at any time. It has the same scope as described in the classic access token section below.
 
 During account creation in plugin settings, click "Generate token". In the modal that opens, copy the code and click the [device login link](https://github.com/login/device).
 
