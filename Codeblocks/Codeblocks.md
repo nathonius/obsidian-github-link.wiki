@@ -58,3 +58,45 @@ state: closed
 sort: updated
 ```
 ````
+
+## List issues for repo
+
+**Note:** results may include both issues and pull requests
+
+| Option      | Values                                          | Description                                                                                 |
+| ----------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `org`       | Name of a user or organization.                 | Required.                                                                                   |
+| `repo`      | Repository name.                                | Required.                                                                                   |
+| `milestone` | Issue milestone, milestone number, `*`, `none`. | Optional.                                                                                   |
+| `state`     | `open`, `closed`, `all`                         | Optional.                                                                                   |
+| `assignee`  | Name of a user, `*`, `none`.                    | Optional.                                                                                   |
+| `creator`   | Name of a user.                                 | Optional.                                                                                   |
+| `mentioned` | Name of a user.                                 | Optional.                                                                                   |
+| `labels`    | Label or array of issue labels.                 | Optional. Only matching issues will be included.                                            |
+| `sort`      | `created`, `updated`, `comments`                | Optional.                                                                                   |
+| `direction` | `desc`, `asc`                                   | Optional.                                                                                   |
+| `since`     | `YYYY-MM-DDTHH:MM:SSZ`                          | Optional. Minimum update date, in full ISO format.                                          |
+| `per_page`  | Integer.                                        | Optional. Number of items to return per-page. Default can be configured in plugin settings. |
+| `page`      | Integer.                                        | Optional. Page of results to use.                                                           |
+### Examples
+#### Most recently created issues for repo
+````
+```github-query
+outputType: table
+queryType: issue
+org: nathonius
+repo: obsidian-github-link
+```
+````
+
+#### Issues for repo with no assignee
+````
+```github-query
+outputType: table
+queryType: issue
+org: nathonius
+repo: obsidian-github-link
+state: all
+assignee: none
+```
+````
