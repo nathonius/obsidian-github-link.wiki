@@ -139,3 +139,16 @@ repo: obsidian-github-link
 state: all
 ```
 ````
+
+## Advanced Queries
+
+GitHub link supports arbitrary queries for issues and pull requests. See the [GitHub documentation](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests) on the subject for details.
+
+### Open pull requests needing my review
+````
+```github-query
+outputType: table
+queryType: pull-request
+query: repo:nathonius/obsidian-github-link is:pr state:open review:required -reviewed-by:@me
+```
+````
