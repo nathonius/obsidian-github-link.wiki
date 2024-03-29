@@ -45,7 +45,7 @@ Raising this value is only recommended if syncing your vault could incur a bandw
 
 **Default: 120**
 
-When Obsidian starts and the plugin is loaded, cache entries older than this number of hours will be cleaned from disk. **Note that even if a result is cached, the value will be updated if it has been more than the minimum time between the same request**, so this value is only intended to keep the cache from growing too large.
+When Obsidian starts and the plugin is loaded, cache entries older than this number of hours will be cleaned from disk. **Note that even if a result is cached, the value will be updated if it has been more than the [minimum time between the same request](https://github.com/nathonius/obsidian-github-link/wiki/Plugin-settings#minimum-time-between-same-request-seconds)**, so this value is only intended to keep the cache from growing too large.
 
 ### Minimum time between same request (seconds)
 
