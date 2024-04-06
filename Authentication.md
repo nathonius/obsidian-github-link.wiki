@@ -26,6 +26,23 @@ Paste the code on GitHub and follow the prompts to authorize the plugin. The mod
 
 ![PasteDeviceCode](https://github.com/nathonius/obsidian-github-link/assets/4851889/ae4a48ec-6f4c-41ba-8f9b-115ea1285a3f)
 
+### Custom OAuth app
+
+You can optionally provide your own OAuth app for more control and a larger request rate limit that is not shared with others. To do so, navigate to [OAuth Apps settings](https://github.com/settings/developers), and create a new application.
+
+> If you wish to set up a complete oauth flow, you can do so, but that process will not be documented here. Instead, this documentation assumes you will use the device flow.
+
+Fill in the form with the following values:
+
+- Account name; use any name you'd like
+- Homepage URL; use any URL you'd like, it does not need to be a real, accessible URL, just a valid URL format
+- Authorization callback URL; use the same URL as the Homepage URL, but append `/auth`
+- Enable Device Flow; you **must** check this box
+
+Click `Register application` to create the app.
+
+Because we are using the device flow, it is not actually necessary to have the client secret. We only need the client ID, which will be pasted in the field in Obsidian. Once that ID is set, clicking the "Generate token" button in plugin settings will use your newly created OAuth app.
+
 ## Access token (fine-grained)
 
 Fine-grained access tokens can be generated in account Settings > Developer settings > Personal access tokens > Fine-grained tokens, or at [this link](https://github.com/settings/tokens?type=beta). Though currently in beta, fine-grained tokens restrict access to ensure the token used by the plugin can only read from GitHub, not make any changes.
