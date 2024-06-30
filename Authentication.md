@@ -54,6 +54,8 @@ For best results with the full suite of features offered by the plugin but no mo
   - Issues (read-only)
   - Pull requests (read-only)
 
+Note that granting only a subset of these permissions will *probably* work if you're only using those features, but this is unsupported and may lead to plugin errors.
+
 ## Access token (classic)
 
 Classic access tokens are similar to fine-grained, but are less restricted. The token should be created with the `repo` scope.
