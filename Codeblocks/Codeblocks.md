@@ -22,7 +22,22 @@ The codeblock should use `github-query` as its language, must be a valid YAML co
 | ------------ | --------------------------------- | ----------------------------------------------------------------------------------- |
 | `outputType` | `table`                           | Required. Only table is currently supported.                                        |
 | `queryType`  | `issue` or `pull-request`         | Required.                                                                           |
-| `columns`    | See Supported Columns list below. | Optional. Should be an array of values. Adding one value overrides the default set. |
+| `columns`    | See list below. Unsupported fields can be accessed via standard javascript notation, ie `labels.0.name`. | Optional. Should be an array of values. Adding one value overrides the default set. |
+
+The following column options are currently supported:
+
+| Column | Notes |
+| --- | --- |
+| `number` | Link to the issue / PR |
+| `repo` | Link to the repository |
+| `author` | Author's name and avatar |
+| `assignee` | Assignee's name and avatar |
+| `created` | Created date |
+| `updated` | Updated date |
+| `closed` | Closed date |
+| `labels` | A list of the labels assigned to the issue / PR |
+| `status` | Status of the issue or PR. |
+| `pr` | **Issue only.** A link to the open PR for this issue if one exists. |
 
 ## List my assigned issues
 
